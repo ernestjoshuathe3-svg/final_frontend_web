@@ -1,0 +1,5 @@
+# Static site: plain HTML/CSS/JS with no framework, dependencies, or build step.
+# Netlify publishes the files in js_acme_blogs/ as-is.
+[build]
+  command = ""
+  publish = "js_acme_blogs"
